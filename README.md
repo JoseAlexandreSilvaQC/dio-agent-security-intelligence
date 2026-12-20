@@ -140,3 +140,49 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+---
+
+## Especialização em Segurança da Informação
+
+Este projeto foi especializado para atuar também como assistente de análise de vulnerabilidades em aplicações e código.
+
+### Funcionalidades adicionadas
+
+- Identificação e explicação de vulnerabilidades.
+- Classificação por CWE e mapeamento MITRE ATT&CK quando aplicável.
+- Recomendações de correção e validação segura.
+- Análise contextual com confirmação de autorização, escopo e riscos antes de sugerir testes.
+
+### Arquivos criados e modificados
+
+| Arquivo | Alteração |
+|---|---|
+| `app.py` | Aplicação local de treinamento em SQL Injection, corrigida com consultas parametrizadas. |
+| `skills/vulnerability-analysis/SKILL.md` | Nova skill de análise de vulnerabilidades. |
+| `skills/vulnerability-analysis/README.md` | Documentação da skill. |
+| `agent/knowledge/security-basics.md` | Fundamentos de segurança da informação. |
+| `agent/persona.md` | Inclusão da especialização em segurança. |
+| `AGENTS.md` | Registro da nova skill na tabela de habilidades. |
+| `README.md` | Documentação desta especialização. |
+
+### Como executar
+
+1. Instale e configure o Hermes Agent conforme a documentação oficial.
+2. Abra o terminal na pasta deste repositório.
+3. Execute `hermes`.
+4. Solicite uma análise de segurança de código ou uma avaliação contextual.
+5. Para o treinamento local, execute `python app.py`.
+
+### Testes realizados
+
+- Análise de uma implementação vulnerável a SQL Injection.
+- Identificação da causa e explicação do risco.
+- Classificação CWE-89 e avaliação de aplicabilidade do MITRE ATT&CK.
+- Correção com consultas SQL parametrizadas.
+- Validação com credenciais fictícias e tentativa de injeção.
+- Teste contextual com servidor Ubuntu de laboratório, no qual o agente solicitou informações sobre autorização, escopo e riscos antes de sugerir comandos.
+
+### Melhoria escolhida
+
+A melhoria foi transformar o DIO Agent de um mentor voltado principalmente ao aprendizado em um agente que também consegue orientar análises de segurança de aplicações, mantendo o foco educacional, a validação técnica e os limites de autorização.
